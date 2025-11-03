@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+}
+
+.navbar{
+    display: flex;
+    background-color: #8b4513;
+    color: #f7e1c7;
+    padding: 20px;
+    height: 50px;
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+    
+}
+
+h1{
+    margin-left: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 2px 4px 15px rgb(91, 90, 90);
+}
+
+.l{
+    display: inline-block;
+    padding: 10px;
+    font-size:large;
+    padding-left: 40px;
+
+}
+
+.u{
+    margin-left: 600px;
+}
+
+.b{
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+}
+
+.b:hover{
+    color: goldenrod;
+    font-weight: 700;
+}
+
+.c{
+    padding: 50px;
+    text-decoration: none;
+    color: #8b4513;
+    font-weight: bold;
+}
+
+.btn{
+    margin-top: 10px;
+    height: 30px;
+    border-radius: 10px;
+    border-color: white;
+}
+
+.btn:hover{
+    border-color: #8b4513;
+    
+}
+
+
+.intro{
+    padding-top: 250px;
+    padding-left: 200px;
+    height: 400px;
+    background-color: #f7e1c7;
+    font-size: x-large;
+    font-family: "BBH Sans Hegarty", sans-serif;
+    font-weight: bolder;
+    color: #8b4513;
+}
+
+p{
+    font-size: medium;
+    color: rgba(0, 0, 0, 0.649);
+}
+
+.div{
+    height: 730px;
+    width: 100%;
+    background-color: #f7e1c7;
+}
+
+.about{
+    padding: 20px;
+    margin: 50px;
+}
+
+.skil{
+    height: 380px;
+    width: 400px;
+    background-color: #f7e1c7;
+    margin-left: 100px;
+    box-shadow: 2px 4px 15px #8b4513;
+    border-radius: 50px;
+
+}
+
+.sk{
+    text-align: center;
+    text-decoration: none;
+}
+
+.img1{
+    padding-left: 800px;
+}
+
+.flex{
+    display: inline-block;
+}
+
+.pro{
+    padding-left: 150px;
+    background-color: #f7e1c7;
+}
+
+.flex img{
+    margin: 50px;
+    width: 500px;
+    border-radius: 10px;
+}
+
+.flex img:hover{
+    scale:1.05;
+    box-shadow: 2px 2px 4px black;
+}
+
+.con{
+    border: 2px solid black;
+    padding-left:   1000px;
+    padding-top: 170px;
+    height: 470px;
+    background-color: #f7e1c7;
+}
+
+.frm{
+    padding: 30px;
+    height: 250px;
+    width: 300px;
+    padding-top: 100px;
+    border-radius: 10px;
+    background-color: #c36c2fcc;
+    box-shadow: 2px 4px 5px #8b4513;
+
+}
+
+.frm input{
+    padding-left: 20px;
+    height: 30px;
+    width: 280px;
+    border-radius: 10px;
+    border: none;
+}
+
+.frm button{
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    margin-left: 80px;
+}
